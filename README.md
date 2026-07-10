@@ -12,6 +12,14 @@ A web-based admin dashboard that allows administrators to manage food items, use
 
 ---
 
+## Technologies Used
+
+- React
+- Firebase Authentication
+- Cloud Firestore
+- React Router
+- CSS
+
 ## Appendix
 
 This project demonstrates the use of React with Firebase Authentication and Firestore. It focuses on building a functional admin panel with protected routes and real-time database integration.
