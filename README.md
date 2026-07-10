@@ -47,14 +47,12 @@ https://food-management-admin-dashboard-g4po5lnjm-htut-7s-projects.vercel.app/lo
 
 ## Features
 
-- User authentication (Register / Login)
-- Protected routing based on authentication
-- Add, update, and delete food items
-- Category management
-- View registered users
-- Comment system for each food item
-- Real-time updates using Firestore
-- Dashboard overview
+- Secure Firebase Authentication
+- Real-time data management with Firestore
+- Protected admin routes
+- Food item management
+- User and comment management
+- Responsive admin dashboard
 
 ---
 
